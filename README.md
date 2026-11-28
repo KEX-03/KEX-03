@@ -58,7 +58,6 @@ When I'm not at work, I'm usually digging through someone else's codebase. I gen
 | **[TaskFlow](https://github.com/KEX-03/taskflow)** *(open source, [live demo](https://taskflow-plum-one.vercel.app))* | Beginner-friendly full-stack task manager built for learning and first open-source contributions: JWT auth with bcrypt hashing, a stats dashboard, task CRUD with search and priority/status filters, and per-user data isolation enforced by the API. Ships with a contributing guide, architecture docs, and `good first issue` labels for newcomers | React, Node.js, Express, MongoDB, Tailwind CSS, Vite |
 | **[react-big-schedule](https://github.com/ansulagrawal/react-big-schedule)** *(open source)* | Merged PRs to a real-time scheduling library: cut redundant re-renders and fixed stale closures ([#327](https://github.com/ansulagrawal/react-big-schedule/pull/327)), added multi-resource event creation via drag-selection ([#336](https://github.com/ansulagrawal/react-big-schedule/pull/336)), and fixed a UTC offset bug in Month view ([#356](https://github.com/ansulagrawal/react-big-schedule/pull/356)) | React, JavaScript |
 | **[Finlens](https://finlens-seven.vercel.app/)** | Personal finance dashboard with custom Canvas charts, RBAC, dark/light theming | React, Vite |
-| **FlowNote** | Notion-inspired block-based editor with keyboard-driven interaction logic | React, JavaScript |
 
 ---
 
