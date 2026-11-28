@@ -136,7 +136,7 @@ When I'm not at work, I'm usually digging through someone else's codebase. I gen
 I'm currently looking for **Software Engineering roles in and around Delhi NCR or Tricity (Chandigarh, Panchkula, Mohali)**. If your team is hiring, or you're working on something interesting (open-source maintainers, that includes you), I'd love to hear from you.
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kex03)
-[![Email](https://img.shields.io/badge/Drop_me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vvk.shrma.03@gmail.com)
+[![Email](https://img.shields.io/badge/Drop_me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viveksharma03@yahoo.com)
 [![Portfolio](https://img.shields.io/badge/View_my_Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-kex03.vercel.app/)
 
 ---
